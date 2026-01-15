@@ -1,0 +1,17 @@
+{
+  "name": "sos-playground",
+  "version": "1.0.0",
+  "description": "School Operating System - Sanskriti The Gurukul",
+  "scripts": {
+    "import": "tsx scripts/import-from-smartsuite.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
